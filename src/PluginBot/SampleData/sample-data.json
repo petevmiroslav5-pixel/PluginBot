@@ -1,0 +1,25 @@
+{
+  "SavedAt": "2026-12-01T18:05:00",
+  "History": [
+    { "Author": "User", "Text": "здравей", "Timestamp": "2026-12-01T17:58:10", "SkillName": null },
+    { "Author": "Bot", "Text": "Добър вечер! Аз съм бот с плъгини. Напиши „помощ“, за да видиш какво мога.", "Timestamp": "2026-12-01T17:58:10", "SkillName": "Поздрави" },
+    { "Author": "User", "Text": "разкажи виц", "Timestamp": "2026-12-01T17:58:40", "SkillName": null },
+    { "Author": "Bot", "Text": "Абстрактният клас отишъл на купон, но никой не успял да го инстанцира.", "Timestamp": "2026-12-01T17:58:40", "SkillName": "Шеги" },
+    { "Author": "User", "Text": "още един виц", "Timestamp": "2026-12-01T17:59:02", "SkillName": null },
+    { "Author": "Bot", "Text": "Има 10 вида хора – тези, които разбират двоичната система, и тези, които не я разбират.", "Timestamp": "2026-12-01T17:59:02", "SkillName": "Шеги" },
+    { "Author": "User", "Text": "колко са 250 лева в евро", "Timestamp": "2026-12-01T18:00:15", "SkillName": null },
+    { "Author": "Bot", "Text": "250 BGN = 127,82 EUR", "Timestamp": "2026-12-01T18:00:15", "SkillName": "Валути" },
+    { "Author": "User", "Text": "какво е времето във Варна", "Timestamp": "2026-12-01T18:01:30", "SkillName": null },
+    { "Author": "Bot", "Text": "Варна: 4°C, ветровито. Приятен ден! (симулирана прогноза)", "Timestamp": "2026-12-01T18:01:30", "SkillName": "Времето" },
+    { "Author": "User", "Text": "коя е най-високата планина в България", "Timestamp": "2026-12-01T18:02:45", "SkillName": null },
+    { "Author": "Bot", "Text": "Не разбрах. Напиши „помощ“, за да видиш какво мога. (Записах въпроса – може да стане идея за ново умение!)", "Timestamp": "2026-12-01T18:02:45", "SkillName": null },
+    { "Author": "User", "Text": "преведи hello на немски", "Timestamp": "2026-12-01T18:03:20", "SkillName": null },
+    { "Author": "Bot", "Text": "Не разбрах. Напиши „помощ“, за да видиш какво мога. (Записах въпроса – може да стане идея за ново умение!)", "Timestamp": "2026-12-01T18:03:20", "SkillName": null },
+    { "Author": "User", "Text": "напомни ми в 19:00 да уча за контролното", "Timestamp": "2026-12-01T18:04:10", "SkillName": null },
+    { "Author": "Bot", "Text": "Добре! Ще ти напомня в 19:00:00: уча за контролното", "Timestamp": "2026-12-01T18:04:10", "SkillName": "Напомняния" }
+  ],
+  "SkillStates": {
+    "QuizSkill": "{\"GamesPlayed\":3,\"BestScore\":4,\"TotalCorrect\":10,\"TotalAsked\":15}",
+    "ReminderSkill": "[{\"Text\":\"уча за контролното\",\"DueAt\":\"2026-12-01T19:00:00\",\"IsDone\":true},{\"Text\":\"предам проекта по ООП\",\"DueAt\":\"2030-01-15T08:00:00\",\"IsDone\":false}]"
+  }
+}

@@ -1,30 +1,22 @@
-// ВРЕМЕННА версия на Program.cs (стъпка 11). В стъпка 13 ще я заменим с окончателната.
 using System.Text;
-using PluginBot.Models;
 using PluginBot.Services;
 using PluginBot.Skills;
+using PluginBot.UI;
 
+// Кирилица в конзолата (особено важно под Windows)
 Console.OutputEncoding = Encoding.UTF8;
-try { Console.InputEncoding = Encoding.UTF8; } catch (IOException) { }
+try { Console.InputEncoding = Encoding.UTF8; } catch (IOException) { /* някои конзоли не позволяват */ }
 
+// 1) Регистър + автоматично откриване на всички умения (без да ги изброяваме!)
 var registry = new SkillRegistry();
 registry.RegisterRange(SkillLoader.DiscoverSkills(typeof(Program).Assembly));
+
+// 2) HelpSkill има нужда от регистъра, затова го добавяме ръчно
 registry.Register(new HelpSkill(registry));
 
-// Цялата логика „кой отговаря“ вече е в ChatBot
+// 3) Ботът, файлът с данни и конзолата
 var bot = new ChatBot("Плъги", registry);
+var storage = new StorageService(Path.Combine(AppContext.BaseDirectory, "data", "bot-data.json"));
+string samplePath = Path.Combine(AppContext.BaseDirectory, "SampleData", "sample-data.json");
 
-Console.WriteLine($"Заредени умения: {bot.Skills.Count}. Празен ред = край.");
-while (true)
-{
-    Console.Write("Ти> ");
-    string? input = Console.ReadLine();
-    if (string.IsNullOrWhiteSpace(input))
-        break;
-
-    BotReply reply = bot.Process(input);
-    string skill = reply.SkillName is null ? "" : $" [{reply.SkillName}]";
-    Console.WriteLine($"{bot.Name}{skill}> {reply.Text}");
-}
-
-Console.WriteLine($"В историята има {bot.History.Count} съобщения.");
+new ConsoleUI(bot, storage, new StatisticsService(), samplePath).Run();
